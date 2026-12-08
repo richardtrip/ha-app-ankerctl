@@ -1,0 +1,15 @@
+name: "Ankerctl (Go)"
+version: "1.0.0"
+slug: "ankerctl"
+description: "Web UI, slicer-bridge en printerbeheer voor AnkerMake M5/M5C (Go-versie)"
+url: "https://github.com/Django1982/ankerctl_go_remake"
+arch:
+  - amd64
+  - aarch64
+init: false
+host_network: true
+webui: "http://[HOST]:4470"
+options:
+  port: 4470
+schema:
+  port: port
