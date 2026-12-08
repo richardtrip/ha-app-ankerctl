@@ -1,7 +1,7 @@
 ARG BUILD_FROM
 
 # Stage 1: Bouw de Go-binary vanuit GitHub
-FROM golang:1.25-alpine AS builder
+FROM golang:alpine AS builder
 
 RUN apk add --no-cache git gcc musl-dev
 
